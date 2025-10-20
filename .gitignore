@@ -1,0 +1,40 @@
+# --- Node / Vite ---
+node_modules/
+dist/
+.vite/
+*.log
+
+# --- Environment ---
+.env
+.env.local
+.env.development
+.env.production
+.env.*.local
+
+# --- Editor / System ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --- TypeScript ---
+*.tsbuildinfo
+
+# --- Tests / Coverage ---
+coverage/
+*.lcov
+
+# --- OS Specific ---
+ehthumbs.db
+Icon?
+Desktop.ini
+
+# --- Deployment cache (gh-pages, etc.) ---
+.cache/
+.gh-pages-cache/
+
+# --- Temporary files ---
+tmp/
+temp/
